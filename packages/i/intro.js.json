@@ -31,6 +31,12 @@
         "files": [
           "*"
         ]
+      },
+      {
+        "basePath": "themes",
+        "files": [
+          "introjs-*.css"
+        ]
       }
     ]
   },
