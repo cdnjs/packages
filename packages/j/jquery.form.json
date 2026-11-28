@@ -18,17 +18,11 @@
     "url": "https://github.com/jquery-form/form.git"
   },
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/jquery-form/form.git",
+    "source": "npm",
+    "target": "jquery-form",
     "fileMap": [
       {
         "basePath": "dist",
-        "files": [
-          "**/*"
-        ]
-      },
-      {
-        "basePath": "src",
         "files": [
           "jquery.form*"
         ]
