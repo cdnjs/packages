@@ -11,12 +11,9 @@
     "target": "git://github.com/getsentry/raven-js.git",
     "fileMap": [
       {
-        "basePath": "packages/raven-js/dist",
+        "basePath": "dist",
         "files": [
-          "raven*.js",
-          "raven*.map",
-          "plugins/*.js",
-          "plugins/*.map"
+          "**/!(*.json)"
         ]
       }
     ]
