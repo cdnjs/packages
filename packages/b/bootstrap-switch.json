@@ -21,7 +21,9 @@
       {
         "basePath": "dist",
         "files": [
-          "*"
+          "css/bootstrap2/*.css",
+          "css/bootstrap3/*.css",
+          "js/*.js"
         ]
       }
     ]
