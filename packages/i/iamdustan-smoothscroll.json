@@ -15,13 +15,13 @@
   "license": "MIT",
   "homepage": "https://iamdustan.github.io/smoothscroll",
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/iamdustan/smoothscroll.git",
+    "source": "npm",
+    "target": "smoothscroll-polyfill",
     "fileMap": [
       {
         "basePath": "dist",
         "files": [
-          "**/*"
+          "*.js"
         ]
       }
     ]

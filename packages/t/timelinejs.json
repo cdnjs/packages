@@ -1,20 +1,26 @@
 {
   "name": "timelinejs",
-  "filename": "js/timeline-min.js",
+  "filename": "js/timeline.min.js",
   "description": "TimelineJS is an open-source tool that enables you to build visually-rich interactive timelines and is available in 40 languages.",
   "homepage": "https://timeline.knightlab.com/",
   "keywords": [
     "timeline"
   ],
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/NUKnightLab/TimelineJS3.git",
+    "source": "npm",
+    "target": "@knight-lab/timelinejs",
     "fileMap": [
       {
-        "basePath": "compiled",
+        "basePath": "dist",
         "files": [
-          "css/**/*",
-          "js/**/*"
+          "css/*.css",
+          "css/*.map",
+          "css/fonts/*.css",
+          "css/icons/*",
+          "css/themes/*.css",
+          "js/*.js",
+          "js/*.map",
+          "js/locale/*.json"
         ]
       }
     ]
