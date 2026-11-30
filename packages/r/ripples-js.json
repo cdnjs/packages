@@ -1,0 +1,53 @@
+{
+  "name": "ripples-js",
+  "description": "WebGL 2 water ripple effect for images and CSS backgrounds. Zero dependencies.",
+  "keywords": [
+    "webgl",
+    "webgl2",
+    "ripples",
+    "water",
+    "ripple",
+    "ripple-effect",
+    "water-effect",
+    "effect",
+    "image",
+    "canvas",
+    "video",
+    "css-background",
+    "interactive-background",
+    "shader",
+    "vanilla-js",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "authors": [
+    {
+      "name": "Andrei Prokin"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/qumeqa/ripples",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qumeqa/ripples.git"
+  },
+  "filename": "ripples.umd.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "ripples-js",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "ripples.umd.min.js",
+          "ripples.umd.js",
+          "ripples.min.mjs",
+          "ripples.mjs"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  }
+}
