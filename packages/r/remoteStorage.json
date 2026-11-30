@@ -27,6 +27,12 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "release",
+        "files": [
+          "remotestorage.js"
+        ]
       }
     ]
   }

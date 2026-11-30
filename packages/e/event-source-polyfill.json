@@ -23,6 +23,12 @@
         "files": [
           "eventsource*"
         ]
+      },
+      {
+        "basePath": "src",
+        "files": [
+          "eventsource*"
+        ]
       }
     ]
   },
