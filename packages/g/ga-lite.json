@@ -16,13 +16,13 @@
     "url": "git://github.com/jehna/ga-lite.git"
   },
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/jehna/ga-lite.git",
+    "source": "npm",
+    "target": "ga-lite",
     "fileMap": [
       {
         "basePath": "dist",
         "files": [
-          "**/*"
+          "*.js"
         ]
       }
     ]

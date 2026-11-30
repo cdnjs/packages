@@ -17,13 +17,14 @@
     "rest"
   ],
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/algolia/algoliasearch-helper-js.git",
+    "source": "npm",
+    "target": "algoliasearch-helper",
     "fileMap": [
       {
         "basePath": "dist",
         "files": [
-          "**/*"
+          "*.js",
+          "*.map"
         ]
       }
     ]

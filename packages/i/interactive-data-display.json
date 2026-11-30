@@ -16,13 +16,16 @@
   },
   "license": "Apache-2.0",
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/predictionmachines/InteractiveDataDisplay.git",
+    "source": "npm",
+    "target": "interactive-data-display",
     "fileMap": [
       {
         "basePath": "dist",
         "files": [
-          "**/*.!(*ts)"
+          "*.css",
+          "*.js",
+          "*.map",
+          "icons/*.png"
         ]
       }
     ],

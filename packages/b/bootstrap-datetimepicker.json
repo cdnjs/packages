@@ -18,8 +18,8 @@
     }
   ],
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/Eonasdan/tempus-dominus.git",
+    "source": "npm",
+    "target": "@eonasdan/tempus-dominus",
     "fileMap": [
       {
         "basePath": "dist",
