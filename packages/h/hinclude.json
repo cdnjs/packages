@@ -11,6 +11,18 @@
     "url": "https://github.com/mnot/hinclude"
   },
   "license": "MIT",
+  "autoupdate": {
+    "source": "git",
+    "target": "https://github.com/mnot/hinclude",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "hinclude.js"
+        ]
+      }
+    ]
+  },
   "authors": [
     {
       "name": "Mark Nottingham",
