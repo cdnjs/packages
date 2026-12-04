@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-absorbers",
+    "target": "@tsparticles/plugin-absorbers",
     "fileMap": [
       {
         "basePath": "",

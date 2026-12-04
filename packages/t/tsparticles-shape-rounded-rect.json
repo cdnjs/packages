@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-rounded-rect",
+    "target": "@tsparticles/shape-rounded-rect",
     "fileMap": [
       {
         "basePath": "",

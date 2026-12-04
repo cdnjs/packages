@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-emitters",
+    "target": "@tsparticles/plugin-emitters",
     "fileMap": [
       {
         "basePath": "",

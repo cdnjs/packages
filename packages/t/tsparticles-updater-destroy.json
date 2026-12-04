@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-updater-destroy",
+    "target": "@tsparticles/updater-destroy",
     "fileMap": [
       {
         "basePath": "",

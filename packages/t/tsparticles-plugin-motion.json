@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-motion",
+    "target": "@tsparticles/plugin-motion",
     "fileMap": [
       {
         "basePath": "",

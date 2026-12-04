@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-text",
+    "target": "@tsparticles/shape-text",
     "fileMap": [
       {
         "basePath": "",

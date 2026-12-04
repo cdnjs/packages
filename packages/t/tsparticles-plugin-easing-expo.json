@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-expo",
+    "target": "@tsparticles/plugin-easing-expo",
     "fileMap": [
       {
         "basePath": "",

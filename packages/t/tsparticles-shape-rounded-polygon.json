@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-rounded-polygon",
+    "target": "@tsparticles/shape-rounded-polygon",
     "fileMap": [
       {
         "basePath": "",

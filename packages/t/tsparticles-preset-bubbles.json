@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-preset-bubbles",
+    "target": "@tsparticles/preset-bubbles",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-path-curves",
+    "target": "@tsparticles/path-curves",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-sine",
+    "target": "@tsparticles/plugin-easing-sine",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-updater-tilt",
+    "target": "@tsparticles/updater-tilt",
     "fileMap": [
       {
         "basePath": "",

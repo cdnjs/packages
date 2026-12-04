@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-updater-opacity",
+    "target": "@tsparticles/updater-opacity",
     "fileMap": [
       {
         "basePath": "",

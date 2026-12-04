@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-path-svg",
+    "target": "@tsparticles/path-svg",
     "fileMap": [
       {
         "basePath": "",

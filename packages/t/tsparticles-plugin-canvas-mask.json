@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-canvas-mask",
+    "target": "@tsparticles/plugin-canvas-mask",
     "fileMap": [
       {
         "basePath": "",

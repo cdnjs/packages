@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-preset-firefly",
+    "target": "@tsparticles/preset-firefly",
     "fileMap": [
       {
         "basePath": "",

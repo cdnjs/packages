@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-updater-stroke-color",
+    "target": "@tsparticles/updater-stroke-color",
     "fileMap": [
       {
         "basePath": "",

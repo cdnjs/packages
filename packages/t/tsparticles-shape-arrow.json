@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-arrow",
+    "target": "@tsparticles/shape-arrow",
     "fileMap": [
       {
         "basePath": "",

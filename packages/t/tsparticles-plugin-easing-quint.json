@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-quint",
+    "target": "@tsparticles/plugin-easing-quint",
     "fileMap": [
       {
         "basePath": "",

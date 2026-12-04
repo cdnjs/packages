@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-updater-orbit",
+    "target": "@tsparticles/updater-orbit",
     "fileMap": [
       {
         "basePath": "",

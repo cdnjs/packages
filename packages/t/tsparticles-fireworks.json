@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-fireworks",
+    "target": "@tsparticles/fireworks",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-interaction-light",
+    "target": "@tsparticles/interaction-light",
     "fileMap": [
       {
         "basePath": "",
