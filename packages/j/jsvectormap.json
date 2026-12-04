@@ -29,10 +29,11 @@
         "files": [
           "js/*.js",
           "css/*.css",
+          "*.@(js|css)",
           "maps/*.js"
         ]
       }
     ]
   },
-  "filename": "js/jsvectormap.min.js"
+  "filename": "jsvectormap.min.js"
 }
