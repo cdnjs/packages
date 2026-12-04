@@ -30,10 +30,12 @@
       {
         "basePath": "dist",
         "files": [
-          "*.js"
+          "*.js",
+          "plugins/*.js",
+          "css/**/*.css"
         ]
       }
     ]
   },
-  "filename": "timepicker-ui.js"
+  "filename": "index.umd.min.js"
 }
