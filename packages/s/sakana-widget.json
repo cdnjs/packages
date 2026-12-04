@@ -31,6 +31,7 @@
         "basePath": "lib",
         "files": [
           "*.js?(.map)",
+          "*.css",
           "**/*.d.ts"
         ]
       }
