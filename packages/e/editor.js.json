@@ -1,6 +1,6 @@
 {
   "name": "editor.js",
-  "filename": "editor.js",
+  "filename": "editorjs.umd.min.js",
   "description": "Editor.js — Native JS, based on API and Open Source",
   "keywords": [
     "codex editor",
@@ -22,7 +22,8 @@
       {
         "basePath": "dist",
         "files": [
-          "editor.js"
+          "editorjs.umd.js",
+          "editorjs.mjs"
         ]
       }
     ]
