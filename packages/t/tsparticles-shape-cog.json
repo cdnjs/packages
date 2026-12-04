@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-cog",
+    "target": "@tsparticles/shape-cog",
     "fileMap": [
       {
         "basePath": "",

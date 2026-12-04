@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-sounds",
+    "target": "@tsparticles/plugin-sounds",
     "fileMap": [
       {
         "basePath": "",

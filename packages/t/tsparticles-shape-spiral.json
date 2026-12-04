@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-spiral",
+    "target": "@tsparticles/shape-spiral",
     "fileMap": [
       {
         "basePath": "",

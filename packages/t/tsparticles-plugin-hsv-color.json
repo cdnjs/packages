@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-hsv-color",
+    "target": "@tsparticles/plugin-hsv-color",
     "fileMap": [
       {
         "basePath": "",

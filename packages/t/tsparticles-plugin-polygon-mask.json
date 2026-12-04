@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-polygon-mask",
+    "target": "@tsparticles/plugin-polygon-mask",
     "fileMap": [
       {
         "basePath": "",

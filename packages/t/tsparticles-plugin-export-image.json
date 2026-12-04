@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-export-image",
+    "target": "@tsparticles/plugin-export-image",
     "fileMap": [
       {
         "basePath": "",

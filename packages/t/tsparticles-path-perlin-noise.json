@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-path-perlin-noise",
+    "target": "@tsparticles/path-perlin-noise",
     "fileMap": [
       {
         "basePath": "",

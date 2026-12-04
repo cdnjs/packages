@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-move-parallax",
+    "target": "@tsparticles/move-parallax",
     "fileMap": [
       {
         "basePath": "",

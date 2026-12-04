@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-export-video",
+    "target": "@tsparticles/plugin-export-video",
     "fileMap": [
       {
         "basePath": "",

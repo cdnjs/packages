@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-shape-image",
+    "target": "@tsparticles/shape-image",
     "fileMap": [
       {
         "basePath": "",

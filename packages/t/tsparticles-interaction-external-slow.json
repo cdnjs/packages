@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-interaction-external-slow",
+    "target": "@tsparticles/interaction-external-slow",
     "fileMap": [
       {
         "basePath": "",

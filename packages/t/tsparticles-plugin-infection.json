@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-infection",
+    "target": "@tsparticles/plugin-infection",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-quad",
+    "target": "@tsparticles/plugin-easing-quad",
     "fileMap": [
       {
         "basePath": "",

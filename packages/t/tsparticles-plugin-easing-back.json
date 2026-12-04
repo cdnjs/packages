@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-back",
+    "target": "@tsparticles/plugin-easing-back",
     "fileMap": [
       {
         "basePath": "",

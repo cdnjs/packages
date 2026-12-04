@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-slim",
+    "target": "@tsparticles/slim",
     "fileMap": [
       {
         "basePath": "",

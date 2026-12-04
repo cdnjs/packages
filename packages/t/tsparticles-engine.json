@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-engine",
+    "target": "@tsparticles/engine",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-interaction-external-pause",
+    "target": "@tsparticles/interaction-external-pause",
     "fileMap": [
       {
         "basePath": "",

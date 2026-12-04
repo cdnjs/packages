@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-updater-size",
+    "target": "@tsparticles/updater-size",
     "fileMap": [
       {
         "basePath": "",

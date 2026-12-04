@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-cubic",
+    "target": "@tsparticles/plugin-easing-cubic",
     "fileMap": [
       {
         "basePath": "",

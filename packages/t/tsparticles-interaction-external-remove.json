@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-interaction-external-remove",
+    "target": "@tsparticles/interaction-external-remove",
     "fileMap": [
       {
         "basePath": "",

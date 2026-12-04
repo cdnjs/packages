@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-preset-fire",
+    "target": "@tsparticles/preset-fire",
     "fileMap": [
       {
         "basePath": "",

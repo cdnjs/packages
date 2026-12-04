@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-move-base",
+    "target": "@tsparticles/move-base",
     "fileMap": [
       {
         "basePath": "",

@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-interaction-external-push",
+    "target": "@tsparticles/interaction-external-push",
     "fileMap": [
       {
         "basePath": "",

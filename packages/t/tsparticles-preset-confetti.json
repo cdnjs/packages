@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-preset-confetti",
+    "target": "@tsparticles/preset-confetti",
     "fileMap": [
       {
         "basePath": "",

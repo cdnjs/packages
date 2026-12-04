@@ -60,7 +60,7 @@
   },
   "autoupdate": {
     "source": "npm",
-    "target": "tsparticles-plugin-easing-circ",
+    "target": "@tsparticles/plugin-easing-circ",
     "fileMap": [
       {
         "basePath": "",
