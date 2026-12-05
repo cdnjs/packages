@@ -6,18 +6,6 @@
     "raven",
     "sentry"
   ],
-  "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/getsentry/raven-js.git",
-    "fileMap": [
-      {
-        "basePath": "dist",
-        "files": [
-          "**/!(*.json)"
-        ]
-      }
-    ]
-  },
   "repository": {
     "type": "git",
     "url": "git://github.com/getsentry/raven-js.git"
