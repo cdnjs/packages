@@ -18,8 +18,8 @@
   },
   "homepage": "https://alexaltea.github.io/unicorn.js/",
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/AlexAltea/unicorn.js.git",
+    "source": "npm",
+    "target": "@alexaltea/unicorn-js",
     "fileMap": [
       {
         "basePath": "dist",

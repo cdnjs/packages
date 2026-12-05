@@ -9,8 +9,8 @@
     "gestures"
   ],
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/hammerjs/hammer.js.git",
+    "source": "npm",
+    "target": "hammerjs",
     "fileMap": [
       {
         "basePath": "",
