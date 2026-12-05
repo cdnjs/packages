@@ -15,8 +15,8 @@
   },
   "license": "MIT",
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/tin-cat/jquery-mosaic.git",
+    "source": "npm",
+    "target": "jquery-mosaic",
     "fileMap": [
       {
         "basePath": "",
