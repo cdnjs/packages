@@ -14,8 +14,8 @@
     "url": "https://github.com/christian-fei/Simple-Jekyll-Search.git"
   },
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/christian-fei/Simple-Jekyll-Search.git",
+    "source": "npm",
+    "target": "simple-jekyll-search",
     "fileMap": [
       {
         "basePath": "dest",
