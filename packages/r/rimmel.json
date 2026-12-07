@@ -1,0 +1,40 @@
+{
+  "name": "rimmel",
+  "description": "A Stream-Oriented UI library for the Rx.Observable Universe",
+  "keywords": [
+    "rimmel",
+    "rimmel.js",
+    "rimmeljs",
+    "rxjs",
+    "rx",
+    "html",
+    "observables",
+    "observable",
+    "reactive",
+    "reactive html"
+  ],
+  "license": "MIT",
+  "homepage": "https://rimmel.js.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactivehtml/rimmel.git"
+  },
+  "filename": "index.mjs",
+  "autoupdate": {
+    "source": "npm",
+    "target": "rimmel",
+    "fileMap": [
+      {
+        "basePath": "dist/globaljs",
+        "files": [
+          "index.mjs?(.map)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Dario Mannu"
+    }
+  ]
+}
