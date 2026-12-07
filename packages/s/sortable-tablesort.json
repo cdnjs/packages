@@ -1,0 +1,38 @@
+{
+  "name": "sortable-tablesort",
+  "description": "A tiny, Vanilla/Plain JavaScript table sorter",
+  "keywords": [
+    "sort",
+    "html",
+    "table",
+    "plain",
+    "vanilla",
+    "javascript"
+  ],
+  "license": "Unlicense",
+  "homepage": "https://github.com/tofsjonas/sortable",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tofsjonas/sortable.git"
+  },
+  "filename": "sortable.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "sortable-tablesort",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "*.@(js|css)",
+          "esm/*.js",
+          "standalone/*.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Jonas Earendel"
+    }
+  ]
+}
