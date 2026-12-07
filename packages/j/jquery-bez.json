@@ -1,0 +1,34 @@
+{
+  "name": "jquery-bez",
+  "description": "Specify jQuery easing functions as cubic-bezier co-ordinates",
+  "keywords": [
+    "jquery",
+    "animation",
+    "bezier",
+    "easing"
+  ],
+  "license": "BSD-2-Clause",
+  "homepage": "https://github.com/rdallasgray/bez",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rdallasgray/bez.git"
+  },
+  "filename": "jquery.bez.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "jquery-bez",
+    "fileMap": [
+      {
+        "basePath": "lib",
+        "files": [
+          "jquery.bez?(.min).js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Robert Dallas Gray"
+    }
+  ]
+}
