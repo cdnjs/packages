@@ -1,0 +1,38 @@
+{
+  "name": "tableexport.jquery.plugin",
+  "description": "html table export",
+  "keywords": [
+    "html5",
+    "javascript",
+    "jquery",
+    "export",
+    "table"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/hhurz/tableExport.jquery.plugin/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hhurz/tableExport.jquery.plugin.git"
+  },
+  "filename": "tableExport.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "tableexport.jquery.plugin",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "tableExport.min.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  },
+  "authors": [
+    {
+      "name": "hhurz"
+    }
+  ]
+}
