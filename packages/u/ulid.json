@@ -1,0 +1,34 @@
+{
+  "name": "ulid",
+  "description": "A universally-unique, lexicographically-sortable, identifier generator",
+  "keywords": [
+    "ulid",
+    "uuid",
+    "id",
+    "identifier"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ulid/javascript#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ulid/javascript.git"
+  },
+  "filename": "index.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "ulid",
+    "fileMap": [
+      {
+        "basePath": "dist/browser",
+        "files": [
+          "index.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Alizain Feerasta"
+    }
+  ]
+}
