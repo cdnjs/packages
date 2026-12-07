@@ -1,0 +1,34 @@
+{
+  "name": "deep-object-diff",
+  "description": "Deep diffs two objects, including nested structures of arrays and objects, and return the difference.",
+  "keywords": [
+    "diff",
+    "object",
+    "deep",
+    "difference"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/mattphillips/deep-object-diff#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mattphillips/deep-object-diff.git"
+  },
+  "filename": "index.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "deep-object-diff",
+    "fileMap": [
+      {
+        "basePath": "mjs",
+        "files": [
+          "*.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Matt Phillips"
+    }
+  ]
+}
