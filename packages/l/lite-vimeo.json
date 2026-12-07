@@ -1,0 +1,32 @@
+{
+  "name": "lite-vimeo",
+  "description": "A web component that loads Vimeo embed iframes faster. ShadowDom based version of Paul Irish' concept.",
+  "keywords": [
+    "web components",
+    "vimeo"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/slightlyoff/lite-vimeo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/slightlyoff/lite-vimeo.git"
+  },
+  "filename": "lite-vimeo.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@slightlyoff/lite-vimeo",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "lite-vimeo.js?(.map)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Alex Russell"
+    }
+  ]
+}
