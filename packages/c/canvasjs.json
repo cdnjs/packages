@@ -2,7 +2,11 @@
   "name": "canvasjs",
   "filename": "canvasjs.min.js",
   "description": "CanvasJS is an easy to use HTML5 & JavaScript Charting library built on Canvas element.",
-  "homepage": "http://canvasjs.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://www.npmjs.com/package/@canvasjs/charts"
+  },
+  "homepage": "https://canvasjs.com/",
   "keywords": [
     "canvas",
     "charts"
@@ -12,5 +16,20 @@
     {
       "name": "fenopix"
     }
-  ]
+  ],
+  "autoupdate": {
+    "source": "npm",
+    "target": "@canvasjs/charts",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "canvasjs.min.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  }
 }
