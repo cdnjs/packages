@@ -1,0 +1,44 @@
+{
+  "name": "q5",
+  "description": "Beginner friendly graphics powered by WebGPU, optimized for interactive art!",
+  "keywords": [
+    "q5.js",
+    "q5js",
+    "WebGPU",
+    "graphics",
+    "p5",
+    "p5js",
+    "p5.js",
+    "p5xjs"
+  ],
+  "license": "LGPL-3.0-only",
+  "homepage": "https://q5js.org/home",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/q5js/q5.js.git"
+  },
+  "filename": "q5.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "q5",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "q5.js"
+        ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "builtinFonts/*.@(png|json)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "quinton-ashley"
+    }
+  ]
+}
