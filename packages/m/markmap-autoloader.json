@@ -1,0 +1,29 @@
+{
+  "name": "markmap-autoloader",
+  "description": "One script tag that turns .markmap blocks into maps",
+  "keywords": [
+    "markmap",
+    "mindmap",
+    "markdown",
+    "autoloader"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/markmap/markmap#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markmap/markmap.git"
+  },
+  "filename": "index.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@markmap/autoloader",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "*.js"
+        ]
+      }
+    ]
+  }
+}
