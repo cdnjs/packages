@@ -1,0 +1,41 @@
+{
+  "name": "motion",
+  "description": "An animation library for JavaScript and React.",
+  "keywords": [
+    "javascript animation",
+    "react animation",
+    "react",
+    "three",
+    "3d",
+    "animation",
+    "gestures",
+    "drag",
+    "spring",
+    "popmotion"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/motiondivision/motion#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/motiondivision/motion.git"
+  },
+  "filename": "motion.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "motion",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "motion.js",
+          "motion.dev.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Matt Perry"
+    }
+  ]
+}
