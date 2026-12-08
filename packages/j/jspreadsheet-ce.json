@@ -1,0 +1,41 @@
+{
+  "name": "jspreadsheet-ce",
+  "description": "Jspreadsheet is a lightweight, vanilla javascript plugin to create amazing web-based interactive data grids with spreadsheet like controls compatible with Excel, Google Spreadsheets and any other spreadsheet software.",
+  "keywords": [
+    "spreadsheet",
+    "spreadsheets",
+    "tables",
+    "table",
+    "excel",
+    "grid",
+    "data grid",
+    "data tables",
+    "javascript data grid",
+    "javascript spreadsheet"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/jspreadsheet/ce",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jspreadsheet/ce.git"
+  },
+  "filename": "index.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "jspreadsheet-ce",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "index.js",
+          "*.css"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Contact"
+    }
+  ]
+}
