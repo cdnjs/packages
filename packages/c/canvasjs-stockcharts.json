@@ -1,0 +1,37 @@
+{
+  "name": "canvasjs-stockcharts",
+  "filename": "canvasjs.stock.min.js",
+  "description": "CanvasJS StockCharts is an HTML5 & JavaScript stock charting library built on the Canvas element.",
+  "repository": {
+    "type": "git",
+    "url": "https://www.npmjs.com/package/@canvasjs/stockcharts"
+  },
+  "homepage": "https://canvasjs.com/",
+  "keywords": [
+    "canvas",
+    "charts",
+    "stock",
+    "financial"
+  ],
+  "license": "Creative Commons Attribution-NonCommercial 3.0",
+  "authors": [
+    {
+      "name": "fenopix"
+    }
+  ],
+  "autoupdate": {
+    "source": "npm",
+    "target": "@canvasjs/stockcharts",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "canvasjs.stock.min.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  }
+}
