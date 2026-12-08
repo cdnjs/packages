@@ -1,0 +1,38 @@
+{
+  "name": "slot-machine-gen",
+  "description": "Create an extremely biased, web-based slot machine game.",
+  "keywords": [
+    "javascript",
+    "html",
+    "web-browser",
+    "plugin",
+    "animation",
+    "slot-machine",
+    "game",
+    "3d-cylinder"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/nuxy/slot-machine-gen#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nuxy/slot-machine-gen.git"
+  },
+  "filename": "slot-machine.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "slot-machine-gen",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "*.@(js|css)?(.map)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Marc S. Brooks"
+    }
+  ]
+}
