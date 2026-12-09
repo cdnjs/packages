@@ -1,0 +1,30 @@
+{
+  "name": "jsqr",
+  "description": "A pure javascript QR code reading library that takes in raw images and will locate, extract and parse any QR code found within.",
+  "keywords": [
+    "qr",
+    "qrcode",
+    "qr-code",
+    "scanner",
+    "decoder"
+  ],
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/cozmo/jsQR#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cozmo/jsQR.git"
+  },
+  "filename": "jsQR.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "jsqr",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "jsQR.js"
+        ]
+      }
+    ]
+  }
+}
