@@ -1,0 +1,40 @@
+{
+  "name": "jspsych",
+  "description": "Behavioral experiments in a browser",
+  "keywords": [
+    "experiments",
+    "psychology",
+    "behavioral",
+    "research"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.jspsych.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jspsych/jsPsych.git"
+  },
+  "filename": "index.browser.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "jspsych",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "index.browser*.js?(.map)"
+        ]
+      },
+      {
+        "basePath": "css",
+        "files": [
+          "*.css"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Josh de Leeuw"
+    }
+  ]
+}
