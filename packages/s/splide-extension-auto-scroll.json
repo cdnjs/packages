@@ -1,0 +1,38 @@
+{
+  "name": "splide-extension-auto-scroll",
+  "description": "The Splide extension for continuously scrolling the slider.",
+  "keywords": [
+    "splide",
+    "slider",
+    "carousel",
+    "slideshow",
+    "lightweight",
+    "touch",
+    "responsive",
+    "auto scroll"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Splidejs/splide-extension-auto-scroll#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Splidejs/splide-extension-auto-scroll.git"
+  },
+  "filename": "splide-extension-auto-scroll.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@splidejs/splide-extension-auto-scroll",
+    "fileMap": [
+      {
+        "basePath": "dist/js",
+        "files": [
+          "splide-extension-auto-scroll?(.min).js?(.map)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Naotoshi Fujita"
+    }
+  ]
+}
