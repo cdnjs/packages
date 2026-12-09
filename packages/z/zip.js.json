@@ -1,0 +1,40 @@
+{
+  "name": "zip.js",
+  "description": "A JavaScript library to zip and unzip files in the browser, Deno and Node.js",
+  "keywords": [
+    "zip",
+    "unzip",
+    "browser",
+    "web",
+    "aes-256",
+    "aes-192",
+    "aes-128",
+    "zip-crypto",
+    "encryption",
+    "zip64"
+  ],
+  "license": "BSD-3-Clause",
+  "homepage": "https://gildas-lormeau.github.io/zip.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gildas-lormeau/zip.js.git"
+  },
+  "filename": "zip.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@zip.js/zip.js",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "*.@(js|wasm)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Gildas Lormeau"
+    }
+  ]
+}
