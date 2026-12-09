@@ -1,0 +1,28 @@
+{
+  "name": "svg-pan-zoom",
+  "description": "JavaScript library for panning and zooming an SVG image from the mouse, touches and programmatically.",
+  "keywords": [
+    "svg",
+    "pan",
+    "zoom"
+  ],
+  "license": "BSD-2-Clause",
+  "homepage": "https://github.com/bumbu/svg-pan-zoom#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bumbu/svg-pan-zoom.git"
+  },
+  "filename": "svg-pan-zoom.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "svg-pan-zoom",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "svg-pan-zoom*"
+        ]
+      }
+    ]
+  }
+}
