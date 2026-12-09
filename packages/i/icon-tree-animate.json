@@ -33,7 +33,7 @@
       },
       {
         "basePath": "dist-browser/esm",
-        "files": ["**/*.js"]
+        "files": ["*.js", "chunks/*.js"]
       }
     ]
   }
