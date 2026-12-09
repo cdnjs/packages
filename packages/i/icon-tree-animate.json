@@ -1,0 +1,40 @@
+{
+  "name": "icon-tree-animate",
+  "description": "React animated icon library with 946 outline and 651 duotone Lottie icons, runtime recoloring, and static, loop, click, and hover playback.",
+  "keywords": [
+    "react",
+    "icon",
+    "icons",
+    "animated-icons",
+    "lottie",
+    "lottie-icons",
+    "icon-library",
+    "recolorable-icons"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.npmjs.com/package/icon-tree-animate",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HasibulHasan098/icon-tree-npm.git"
+  },
+  "authors": [
+    {
+      "name": "HasibulHasan098"
+    }
+  ],
+  "filename": "icon-tree-animate.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "icon-tree-animate",
+    "fileMap": [
+      {
+        "basePath": "dist-browser/umd",
+        "files": ["icon-tree-animate.min.js"]
+      },
+      {
+        "basePath": "dist-browser/esm",
+        "files": ["**/*.js"]
+      }
+    ]
+  }
+}
