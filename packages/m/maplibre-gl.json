@@ -1,7 +1,7 @@
 {
   "name": "maplibre-gl",
   "description": "A WebGL interactive maps library",
-  "filename": "maplibre-gl.js",
+  "filename": "maplibre-gl.mjs",
   "license": "BSD-3-Clause",
   "homepage": "https://maplibre.org/maplibre-gl-js/docs/",
   "repository": {
@@ -21,7 +21,7 @@
       {
         "basePath": "dist",
         "files": [
-          "*.@(js|css)?(.map)"
+          "*.@(js|mjs|css)?(.map)"
         ]
       }
     ]
