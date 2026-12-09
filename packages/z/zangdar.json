@@ -1,0 +1,41 @@
+{
+  "name": "zangdar",
+  "description": "A JavaScript library to simply generate and handle HTML form wizards",
+  "keywords": [
+    "javascript",
+    "form",
+    "wizard",
+    "html",
+    "simple",
+    "handle",
+    "js",
+    "magic"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/betaWeb/zangdar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/betaWeb/zangdar.git"
+  },
+  "filename": "zangdar.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "zangdar",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "zangdar.min.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  },
+  "authors": [
+    {
+      "name": "Cyprien GLEPIN"
+    }
+  ]
+}
