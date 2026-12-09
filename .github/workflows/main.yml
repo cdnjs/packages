@@ -37,7 +37,7 @@ jobs:
       - name: compute files
         id: files
         env:
-          DOCKER_IMAGE: ghcr.io/cdnjs/tools:c24712f836002d9b8ad074efa46afa4e1db6be66c
+          DOCKER_IMAGE: ghcr.io/cdnjs/tools:c97e889d44f4edd2c8c75ba19c90239fe2bc62206
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mapfile -d '' files < <(
