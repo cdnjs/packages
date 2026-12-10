@@ -21,6 +21,18 @@
         "files": [
           "**/*"
         ]
+      },
+      {
+        "basePath": "public/javascripts/gmaps4rails",
+        "files": [
+          "gmaps4rails.*.js"
+        ]
+      },
+      {
+        "basePath": "public/stylesheets",
+        "files": [
+          "gmaps4rails.css"
+        ]
       }
     ]
   },

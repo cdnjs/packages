@@ -23,6 +23,22 @@
         "files": [
           "**/*"
         ]
+      },
+      {
+        "basePath": "build",
+        "files": [
+          "*.@(js|js.map)",
+          "helpers/*.@(js|js.map)",
+          "modules/*.@(js|js.map)"
+        ]
+      },
+      {
+        "basePath": "build/package",
+        "files": [
+          "*.@(js|js.map)",
+          "helpers/*.@(js|js.map)",
+          "modules/*.@(js|js.map)"
+        ]
       }
     ]
   },

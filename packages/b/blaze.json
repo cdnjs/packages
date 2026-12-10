@@ -28,6 +28,19 @@
         "files": [
           "**/*"
         ]
+      },
+      {
+        "basePath": "scss/dist",
+        "files": [
+          "*.css"
+        ]
+      },
+      {
+        "basePath": "atoms/dist",
+        "files": [
+          "blaze-atoms.js",
+          "blaze-atoms/*.js"
+        ]
       }
     ]
   },
