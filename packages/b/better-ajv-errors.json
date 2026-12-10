@@ -36,6 +36,13 @@
           "json/*.js?(.map)",
           "validation-errors/*.js?(.map)"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "index.mjs?(.map)",
+          "index.cjs?(.map)"
+        ]
       }
     ]
   },
