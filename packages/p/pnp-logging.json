@@ -25,6 +25,13 @@
           "*.js",
           "*.js.map"
         ]
+      },
+      {
+        "basePath": "esm",
+        "files": [
+          "*.js",
+          "*.js.map"
+        ]
       }
     ]
   },

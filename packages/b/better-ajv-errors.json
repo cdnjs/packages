@@ -25,6 +25,24 @@
         "files": [
           "**/*.mjs?(.map)"
         ]
+      },
+      {
+        "basePath": "lib/esm",
+        "files": [
+          "helpers.js?(.map)",
+          "index.js?(.map)",
+          "types.js?(.map)",
+          "utils.js?(.map)",
+          "json/*.js?(.map)",
+          "validation-errors/*.js?(.map)"
+        ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "index.mjs?(.map)",
+          "index.cjs?(.map)"
+        ]
       }
     ]
   },

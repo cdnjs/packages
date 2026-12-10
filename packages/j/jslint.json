@@ -28,6 +28,12 @@
         "files": [
           "jslint.mjs"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "jslint.js"
+        ]
       }
     ]
   },

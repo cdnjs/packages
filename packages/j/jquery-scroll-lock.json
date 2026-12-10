@@ -30,6 +30,12 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "jquery-scrollLock.js"
+        ]
       }
     ]
   },

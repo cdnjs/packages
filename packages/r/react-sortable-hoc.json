@@ -39,6 +39,13 @@
           "react-sortable-hoc.umd.js",
           "react-sortable-hoc.umd.min.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "index.umd.js",
+          "index.umd.js.map"
+        ]
       }
     ]
   },

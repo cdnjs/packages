@@ -34,6 +34,12 @@
         "files": [
           "stampit.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "stampit.min.js"
+        ]
       }
     ]
   },

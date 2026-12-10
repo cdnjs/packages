@@ -40,6 +40,14 @@
         "files": [
           "*.min.js"
         ]
+      },
+      {
+        "basePath": "lib",
+        "files": [
+          "anime.esm.min.js",
+          "anime.iife.min.js",
+          "anime.umd.min.js"
+        ]
       }
     ]
   },

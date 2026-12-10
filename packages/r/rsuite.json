@@ -23,6 +23,15 @@
         "files": [
           "**/*"
         ]
+      },
+      {
+        "basePath": "lib/dist",
+        "files": [
+          "rsuite*.js",
+          "rsuite*.css",
+          "rsuite*.map",
+          "rsuite.min.js.LICENSE.txt"
+        ]
       }
     ]
   },

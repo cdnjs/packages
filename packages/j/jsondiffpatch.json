@@ -27,6 +27,15 @@
           "moves/*.js",
           "formatters/styles/*.css"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "jsondiffpatch.umd.js",
+          "jsondiffpatch.umd.slim.js",
+          "jsondiffpatch.esm.js",
+          "jsondiffpatch.esm.js.map"
+        ]
       }
     ]
   },

@@ -25,6 +25,15 @@
         "files": [
           "chroma.min.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "chroma.cjs",
+          "chroma.min.cjs",
+          "chroma-light.cjs",
+          "chroma-light.min.cjs"
+        ]
       }
     ]
   },

@@ -27,6 +27,13 @@
         "files": [
           "index.mjs"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "lockr.esm.js",
+          "lockr.esm.js.map"
+        ]
       }
     ]
   },

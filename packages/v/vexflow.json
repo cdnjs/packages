@@ -32,6 +32,13 @@
           "vexflow!(*tests*).js",
           "vexflow!(*tests*).js.map"
         ]
+      },
+      {
+        "basePath": "build",
+        "files": [
+          "vexflow!(*tests*).js",
+          "vexflow!(*tests*).js.map"
+        ]
       }
     ]
   },

@@ -25,6 +25,13 @@
         "files": [
           "simplex-noise*"
         ]
+      },
+      {
+        "basePath": "dist/esm",
+        "files": [
+          "simplex-noise.js",
+          "simplex-noise.js.map"
+        ]
       }
     ]
   },

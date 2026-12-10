@@ -20,6 +20,12 @@
         "files": [
           "tinycolor.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "esm/tinycolor.js"
+        ]
       }
     ]
   },

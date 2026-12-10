@@ -38,6 +38,20 @@
         "files": [
           "**/*.js"
         ]
+      },
+      {
+        "basePath": "dist/umd",
+        "files": [
+          "scrollmagic.js",
+          "scrollmagic.js.map"
+        ]
+      },
+      {
+        "basePath": "dist/esm",
+        "files": [
+          "scrollmagic.esm.js",
+          "scrollmagic.esm.js.map"
+        ]
       }
     ]
   },
