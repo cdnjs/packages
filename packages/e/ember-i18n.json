@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git://github.com/jamesarosen/ember-i18n.git"
   },
-  "filename": "i18n.min.js",
+  "filename": "lib/i18n.min.js",
   "license": "Apache-2.0",
   "autoupdate": {
     "source": "npm",
@@ -21,7 +21,18 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "lib/i18n.js",
+          "lib/i18n-plurals.js"
+        ]
       }
+    ],
+    "ignoreVersions": [
+      "4.*",
+      "5.*"
     ]
   },
   "authors": [

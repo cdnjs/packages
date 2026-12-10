@@ -1,6 +1,6 @@
 {
   "description": "Drag and Drop for React",
-  "filename": "umd/ReactDnD.min.js",
+  "filename": "index.min.js",
   "homepage": "https://github.com/react-dnd/react-dnd#readme",
   "keywords": [
     "react",
@@ -31,6 +31,18 @@
         "basePath": "dist",
         "files": [
           "**/*"
+        ]
+      },
+      {
+        "basePath": "lib",
+        "files": [
+          "*.@(js|js.map)",
+          "core/*.@(js|js.map)",
+          "hooks/*.@(js|js.map)",
+          "hooks/useDrag/*.@(js|js.map)",
+          "hooks/useDrop/*.@(js|js.map)",
+          "internals/*.@(js|js.map)",
+          "types/*.@(js|js.map)"
         ]
       }
     ]

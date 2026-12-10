@@ -1,6 +1,6 @@
 {
   "name": "Jouele",
-  "filename": "jouele.js",
+  "filename": "jouele.min.js",
   "description": "Jouele is a simple and beautiful audio player for the web. ",
   "keywords": [
     "jquery",
@@ -23,6 +23,13 @@
         "basePath": "dist",
         "files": [
           "**/*"
+        ]
+      },
+      {
+        "basePath": "jouele",
+        "files": [
+          "jouele.min.css",
+          "jouele.min.js"
         ]
       }
     ]

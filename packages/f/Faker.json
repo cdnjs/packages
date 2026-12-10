@@ -23,7 +23,17 @@
         "files": [
           "**/*"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "faker.js",
+          "faker.min.js"
+        ]
       }
+    ],
+    "ignoreVersions": [
+      "6.6.6"
     ]
   },
   "authors": [
