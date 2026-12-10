@@ -1,6 +1,6 @@
 {
   "name": "Jouele",
-  "filename": "jouele.js",
+  "filename": "jouele.min.js",
   "description": "Jouele is a simple and beautiful audio player for the web. ",
   "keywords": [
     "jquery",

@@ -30,6 +30,9 @@
           "font-logos.@(eot|svg|ttf|woff|woff2)"
         ]
       }
+    ],
+    "ignoreVersions": [
+      "v1.*"
     ]
   },
   "authors": [

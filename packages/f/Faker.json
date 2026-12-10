@@ -31,6 +31,9 @@
           "faker.min.js"
         ]
       }
+    ],
+    "ignoreVersions": [
+      "6.6.6"
     ]
   },
   "authors": [

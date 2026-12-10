@@ -1,6 +1,6 @@
 {
   "name": "gmaps4rails",
-  "filename": "gmaps4rails.min.js",
+  "filename": "gmaps_google.min.js",
   "description": "Enables easy Google map + overlays creation",
   "homepage": "http://apneadiving.github.io/",
   "keywords": [

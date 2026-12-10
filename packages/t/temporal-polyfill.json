@@ -1,7 +1,7 @@
 {
   "name": "temporal-polyfill",
   "description": "A lightweight polyfill for Temporal, successor to the JavaScript Date object",
-  "filename": "global.min.js",
+  "filename": "global.esm.js",
   "keywords": [
     "Temporal",
     "polyfill",

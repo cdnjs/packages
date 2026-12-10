@@ -16,7 +16,7 @@
     "type": "git",
     "url": "git+https://github.com/jakearchibald/idb-keyval.git"
   },
-  "filename": "idb-keyval-cjs-compat.min.js",
+  "filename": "compat.min.js",
   "autoupdate": {
     "source": "npm",
     "target": "idb-keyval",

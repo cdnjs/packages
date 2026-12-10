@@ -13,7 +13,7 @@
     "performance"
   ],
   "license": "MIT",
-  "filename": "snabbdom.min.js",
+  "filename": "index.min.js",
   "autoupdate": {
     "source": "npm",
     "target": "snabbdom",

@@ -31,6 +31,13 @@
           "rapidoid.min.js",
           "rapidoid.min.css"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "rapidoid.min.js",
+          "rapidoid.min.css"
+        ]
       }
     ]
   },

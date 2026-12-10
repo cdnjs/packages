@@ -42,6 +42,9 @@
           "blaze-atoms/*.js"
         ]
       }
+    ],
+    "ignoreVersions": [
+      "5.0.0"
     ]
   },
   "authors": [

@@ -1,6 +1,6 @@
 {
   "description": "Drag and Drop for React",
-  "filename": "umd/ReactDnD.min.js",
+  "filename": "index.min.js",
   "homepage": "https://github.com/react-dnd/react-dnd#readme",
   "keywords": [
     "react",

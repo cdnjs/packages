@@ -23,12 +23,16 @@
         ]
       },
       {
-        "basePath": "",
+        "basePath": "lib",
         "files": [
-          "lib/i18n.js",
-          "lib/i18n-plurals.js"
+          "i18n.js",
+          "i18n-plurals.js"
         ]
       }
+    ],
+    "ignoreVersions": [
+      "4.*",
+      "5.*"
     ]
   },
   "authors": [
