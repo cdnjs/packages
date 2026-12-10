@@ -26,15 +26,6 @@
         "files": [
           "*.@(js|ts)"
         ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "iife/*.js?(.map)",
-          "iife-compat/*.js?(.map)",
-          "esm/*.js?(.map)",
-          "esm-compat/*.js?(.map)"
-        ]
       }
     ]
   },

@@ -22,15 +22,6 @@
         "files": [
           "rapidoid*"
         ]
-      },
-      {
-        "basePath": "rapidoid-html/src/main/resources/public",
-        "files": [
-          "rapidoid.js",
-          "rapidoid.css",
-          "rapidoid.min.js",
-          "rapidoid.min.css"
-        ]
       }
     ]
   },

@@ -32,18 +32,6 @@
         "files": [
           "**/*"
         ]
-      },
-      {
-        "basePath": "lib",
-        "files": [
-          "*.@(js|js.map)",
-          "core/*.@(js|js.map)",
-          "hooks/*.@(js|js.map)",
-          "hooks/useDrag/*.@(js|js.map)",
-          "hooks/useDrop/*.@(js|js.map)",
-          "internals/*.@(js|js.map)",
-          "types/*.@(js|js.map)"
-        ]
       }
     ]
   },

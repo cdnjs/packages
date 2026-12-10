@@ -24,13 +24,6 @@
         "files": [
           "**/*"
         ]
-      },
-      {
-        "basePath": "jouele",
-        "files": [
-          "jouele.min.css",
-          "jouele.min.js"
-        ]
       }
     ]
   },

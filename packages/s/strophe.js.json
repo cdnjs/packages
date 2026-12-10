@@ -17,13 +17,6 @@
           "strophe.js",
           "strophe.min.js"
         ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "strophe.js",
-          "strophe.min.js"
-        ]
       }
     ],
     "ignoreVersions": [

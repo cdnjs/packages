@@ -30,13 +30,6 @@
         "files": [
           "*.js"
         ]
-      },
-      {
-        "basePath": "",
-        "files": [
-          "docsify-sidebarFooter.js",
-          "docsify-sidebarFooter.min.js"
-        ]
       }
     ]
   },
