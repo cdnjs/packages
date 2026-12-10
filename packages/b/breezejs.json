@@ -35,6 +35,30 @@
           "rxjs/*.js?(.map)",
           "validation/*.js?(.map)"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "breeze.*.js"
+        ]
+      },
+      {
+        "basePath": "bundles",
+        "files": [
+          "*.js?(.map)"
+        ]
+      },
+      {
+        "basePath": "fesm2022",
+        "files": [
+          "*.mjs?(.map)"
+        ]
+      },
+      {
+        "basePath": "fesm2020",
+        "files": [
+          "*.mjs?(.map)"
+        ]
       }
     ]
   }

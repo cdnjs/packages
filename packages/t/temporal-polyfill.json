@@ -25,6 +25,15 @@
           "index.js",
           "chunks/*.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "global.js",
+          "global.js.map",
+          "*.mjs",
+          "*.mjs.map"
+        ]
       }
     ]
   },

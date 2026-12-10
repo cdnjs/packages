@@ -28,6 +28,14 @@
         "files": [
           "*.@(js|css)"
         ]
+      },
+      {
+        "basePath": "umd",
+        "files": [
+          "antd-mobile.js",
+          "index*.css",
+          "*.svg"
+        ]
       }
     ]
   }

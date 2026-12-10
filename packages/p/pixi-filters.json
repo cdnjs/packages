@@ -35,6 +35,22 @@
           "pixi-filters.mjs",
           "pixi-filters.mjs.map"
         ]
+      },
+      {
+        "basePath": "dist/browser",
+        "files": [
+          "pixi-filters.js",
+          "pixi-filters.js.map",
+          "pixi-filters.mjs",
+          "pixi-filters.mjs.map"
+        ]
+      },
+      {
+        "basePath": "lib",
+        "files": [
+          "pixi-filters.js",
+          "pixi-filters.js.map"
+        ]
       }
     ]
   },

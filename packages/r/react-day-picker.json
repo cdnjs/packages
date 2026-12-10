@@ -29,6 +29,23 @@
         "files": [
           "*.@(js|css|map)"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "style.css",
+          "style.css.map",
+          "*.min.js",
+          "*.min.js.map",
+          "index.esm.js",
+          "index.esm.js.map"
+        ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "style.css"
+        ]
       }
     ]
   },

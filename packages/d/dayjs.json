@@ -24,6 +24,17 @@
           "dayjs*",
           "+(locale|plugin)/!(*.ts)"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "*.js",
+          "*.mjs",
+          "locale/*.js",
+          "locale/*.mjs",
+          "plugin/*.js",
+          "plugin/*.mjs"
+        ]
       }
     ]
   },

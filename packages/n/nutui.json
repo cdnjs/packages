@@ -36,6 +36,16 @@
           "nutui.umd.js",
           "style.css"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "nutui.css",
+          "nutui.css.map",
+          "nutui.min.css",
+          "nutui.min.js",
+          "nutui.min.js.map"
+        ]
       }
     ]
   },

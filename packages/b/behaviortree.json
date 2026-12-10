@@ -29,6 +29,13 @@
         "files": [
           "index.umd.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "index.umd.js",
+          "index.js"
+        ]
       }
     ]
   },

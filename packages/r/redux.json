@@ -30,6 +30,12 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "dist/es",
+        "files": [
+          "redux.mjs"
+        ]
       }
     ]
   },

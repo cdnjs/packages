@@ -23,6 +23,12 @@
         "files": [
           "bootstrap-avatars*"
         ]
+      },
+      {
+        "basePath": "css",
+        "files": [
+          "mdb*.min.css"
+        ]
       }
     ]
   },

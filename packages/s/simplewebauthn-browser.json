@@ -20,6 +20,10 @@
       {
         "basePath": "dist/bundle",
         "files": ["*.js"]
+      },
+      {
+        "basePath": "bundle",
+        "files": ["index.es5.umd.min.js"]
       }
     ]
   },

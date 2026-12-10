@@ -28,6 +28,13 @@
         "files": [
           "jquery-extendext.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "jQuery.extendext.js",
+          "jQuery.extendext.min.js"
+        ]
       }
     ]
   },

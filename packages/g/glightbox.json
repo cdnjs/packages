@@ -28,6 +28,14 @@
           "css/*.css",
           "js/*.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "glightbox.css",
+          "style.css",
+          "*.umd.js"
+        ]
       }
     ]
   },

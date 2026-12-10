@@ -30,6 +30,18 @@
         "files": [
           "*.mjs"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "react-spring.esm.js"
+        ]
+      },
+      {
+        "basePath": "dist/esm",
+        "files": [
+          "index.js"
+        ]
       }
     ]
   },

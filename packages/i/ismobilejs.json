@@ -22,6 +22,12 @@
         "files": [
           "@(cjs|esm)/isMobile.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "isMobile.min.js"
+        ]
       }
     ]
   },

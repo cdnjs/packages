@@ -23,6 +23,18 @@
           "all/global.js",
           "index.global*.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "main.js",
+          "main.min.js",
+          "main.css",
+          "main.min.css",
+          "locales-all.js",
+          "locales-all.min.js",
+          "locales/*.js"
+        ]
       }
     ]
   },
