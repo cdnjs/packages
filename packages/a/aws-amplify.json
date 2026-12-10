@@ -28,18 +28,6 @@
     "url": "git+https://github.com/aws-amplify/amplify-js.git"
   },
   "filename": "aws-amplify.min.js",
-  "autoupdate": {
-    "source": "npm",
-    "target": "aws-amplify",
-    "fileMap": [
-      {
-        "basePath": "dist",
-        "files": [
-          "*.@(js|map)"
-        ]
-      }
-    ]
-  },
   "authors": [
     {
       "name": "Amazon Web Services"
