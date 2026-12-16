@@ -1,0 +1,39 @@
+{
+  "name": "chiron-sung-hk",
+  "description": "Chiron Sung HK, a variable Traditional Chinese typeface for Hong Kong, packaged by Fontsource.",
+  "keywords": [
+    "font",
+    "typeface",
+    "chinese",
+    "traditional chinese",
+    "hong kong",
+    "variable",
+    "fontsource",
+    "chiron-sung-hk"
+  ],
+  "license": "OFL-1.1",
+  "homepage": "https://github.com/chiron-fonts/chiron-sung-hk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fontsource/font-files.git"
+  },
+  "filename": "index.css",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@fontsource-variable/chiron-sung-hk",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "*.css",
+          "files/*.woff2"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Chiron Fonts"
+    }
+  ]
+}
