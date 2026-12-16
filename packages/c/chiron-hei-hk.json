@@ -1,0 +1,39 @@
+{
+  "name": "chiron-hei-hk",
+  "description": "Chiron Hei HK, a variable Traditional Chinese typeface for Hong Kong, packaged by Fontsource.",
+  "keywords": [
+    "font",
+    "typeface",
+    "chinese",
+    "traditional chinese",
+    "hong kong",
+    "variable",
+    "fontsource",
+    "chiron-hei-hk"
+  ],
+  "license": "OFL-1.1",
+  "homepage": "https://github.com/chiron-fonts/chiron-hei-hk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fontsource/font-files.git"
+  },
+  "filename": "index.css",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@fontsource-variable/chiron-hei-hk",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "*.css",
+          "files/*.woff2"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Chiron Fonts"
+    }
+  ]
+}
