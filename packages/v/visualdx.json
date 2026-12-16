@@ -1,0 +1,35 @@
+{
+  "name": "visualdx",
+  "description": "Webflow JavaScript library that adds popups, tabs, copy buttons, breadcrumbs and more using custom HTML attributes.",
+  "keywords": [
+    "webflow",
+    "attributes",
+    "ui",
+    "components",
+    "no-code"
+  ],
+  "license": "ISC",
+  "homepage": "https://www.visualdx.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://www.npmjs.com/package/visualdx"
+  },
+  "filename": "vdx.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "visualdx",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "vdx.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "VisualDX"
+    }
+  ]
+}
