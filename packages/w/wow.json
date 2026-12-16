@@ -1,35 +1,37 @@
 {
   "name": "wow",
   "filename": "wow.min.js",
-  "description": "Reveal CSS animation as you scroll down a page",
+  "description": "Reveal CSS animations as you scroll down a page. No dependencies.",
   "keywords": [
     "scroll",
     "animation",
     "reveal"
   ],
-  "homepage": "http://mynameismatthieu.com/WOW/",
+  "homepage": "https://dellacmatt.github.io/WOW/",
   "repository": {
     "type": "git",
-    "url": "git://github.com/matthieua/WOW.git"
+    "url": "https://github.com/dellacmatt/WOW.git"
   },
   "autoupdate": {
     "source": "git",
-    "target": "git://github.com/matthieua/WOW.git",
+    "target": "https://github.com/dellacmatt/WOW.git",
     "fileMap": [
       {
         "basePath": "dist",
         "files": [
-          "*"
+          "*.js",
+          "*.mjs",
+          "*.css",
+          "css/*.css"
         ]
       }
     ]
   },
-  "license": "GPL-3.0",
+  "license": "MIT",
   "authors": [
     {
-      "name": "Matthieu Aussaguel",
-      "email": "matthieu.aussaguel@gmail.com",
-      "url": "http://mynameismatthieu.com/"
+      "name": "Matt Dellac",
+      "url": "https://dellac.io"
     }
   ]
 }
