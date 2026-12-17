@@ -21,9 +21,10 @@
     "target": "better-ajv-errors",
     "fileMap": [
       {
-        "basePath": "lib/esm",
+        "basePath": "dist",
         "files": [
-          "**/*.mjs?(.map)"
+          "index.mjs?(.map)",
+          "index.cjs?(.map)"
         ]
       }
     ]
