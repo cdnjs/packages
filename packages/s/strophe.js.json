@@ -1,6 +1,6 @@
 {
   "name": "strophe.js",
-  "filename": "strophe.min.js",
+  "filename": "strophe.umd.min.js",
   "description": "Strophe.js is an XMPP library for JavaScript",
   "homepage": "http://strophe.im/strophejs",
   "repository": {
@@ -8,8 +8,8 @@
     "url": "git://github.com/strophe/strophejs.git"
   },
   "autoupdate": {
-    "source": "git",
-    "target": "git://github.com/strophe/strophejs.git",
+    "source": "npm",
+    "target": "strophe.js",
     "fileMap": [
       {
         "basePath": "",
@@ -17,10 +17,22 @@
           "strophe.js",
           "strophe.min.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "strophe.js",
+          "strophe.min.js"
+        ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "strophe.umd.js",
+          "strophe.umd.min.js",
+          "strophe.esm.js"
+        ]
       }
-    ],
-    "ignoreVersions": [
-      "release-1.2.0"
     ]
   },
   "keywords": [

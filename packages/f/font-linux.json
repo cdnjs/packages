@@ -22,7 +22,17 @@
         "files": [
           "font-linux.*"
         ]
+      },
+      {
+        "basePath": "assets",
+        "files": [
+          "font-logos.css",
+          "font-logos.@(eot|svg|ttf|woff|woff2)"
+        ]
       }
+    ],
+    "ignoreVersions": [
+      "v1.*"
     ]
   },
   "authors": [

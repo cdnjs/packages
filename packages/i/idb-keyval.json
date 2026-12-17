@@ -16,7 +16,7 @@
     "type": "git",
     "url": "git+https://github.com/jakearchibald/idb-keyval.git"
   },
-  "filename": "idb-keyval-cjs-compat.min.js",
+  "filename": "compat.min.js",
   "autoupdate": {
     "source": "npm",
     "target": "idb-keyval",
@@ -25,6 +25,15 @@
         "basePath": "dist",
         "files": [
           "*.@(js|ts)"
+        ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "iife/*.js?(.map)",
+          "iife-compat/*.js?(.map)",
+          "esm/*.js?(.map)",
+          "esm-compat/*.js?(.map)"
         ]
       }
     ]

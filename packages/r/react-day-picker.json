@@ -19,7 +19,7 @@
     "type": "git",
     "url": "git+https://github.com/gpbl/react-day-picker.git"
   },
-  "filename": "react-day-picker.min.js",
+  "filename": "src/style.css",
   "autoupdate": {
     "source": "npm",
     "target": "react-day-picker",
@@ -28,6 +28,29 @@
         "basePath": "lib",
         "files": [
           "*.@(js|css|map)"
+        ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "style.css",
+          "style.css.map",
+          "*.min.js",
+          "*.min.js.map",
+          "index.esm.js",
+          "index.esm.js.map"
+        ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "style.css"
+        ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "src/style.css"
         ]
       }
     ]
