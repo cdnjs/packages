@@ -19,17 +19,5 @@
       "name": "Sentry"
     }
   ],
-  "autoupdate": {
-    "source": "npm",
-    "target": "@sentry/browser",
-    "fileMap": [
-      {
-        "basePath": "build",
-        "files": [
-          "*.js"
-        ]
-      }
-    ]
-  },
   "filename": "bundle.min.js"
 }
