@@ -1,0 +1,41 @@
+{
+  "name": "draco",
+  "description": "Draco is a library for compressing and decompressing 3D geometric meshes and point clouds.",
+  "keywords": [
+    "3d",
+    "mesh",
+    "compression",
+    "point cloud",
+    "gltf",
+    "webassembly",
+    "wasm",
+    "three.js"
+  ],
+  "license": "Apache-2.0",
+  "homepage": "https://google.github.io/draco/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/google/draco.git"
+  },
+  "filename": "draco_decoder.js",
+  "autoupdate": {
+    "source": "git",
+    "target": "git+https://github.com/google/draco.git",
+    "fileMap": [
+      {
+        "basePath": "javascript",
+        "files": [
+          "*.@(js|wasm)"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  },
+  "authors": [
+    {
+      "name": "Google"
+    }
+  ]
+}
