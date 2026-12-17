@@ -19,6 +19,15 @@
           "dna-engine*.js",
           "dna-engine*.css"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "dna.js",
+          "dna.dev.js",
+          "dna.min.js",
+          "dna.css"
+        ]
       }
     ]
   },

@@ -32,7 +32,9 @@
       {
         "basePath": "umd",
         "files": [
-          "antd-mobile.js"
+          "antd-mobile.js",
+          "index*.css",
+          "*.svg"
         ]
       }
     ]

@@ -58,6 +58,28 @@
           "QCObjects.js",
           "QCObjects.js.map"
         ]
+      },
+      {
+        "basePath": "public/browser",
+        "files": [
+          "index.js",
+          "index.js.map"
+        ]
+      },
+      {
+        "basePath": "browser",
+        "files": [
+          "index.js",
+          "index.js.map",
+          "chunks/chunk-*.js",
+          "chunks/chunk-*.js.map"
+        ]
+      },
+      {
+        "basePath": "src",
+        "files": [
+          "QCObjects.js"
+        ]
       }
     ]
   },

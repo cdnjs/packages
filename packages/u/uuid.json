@@ -28,6 +28,12 @@
         "files": [
           "!(*uuid-bin).js"
         ]
+      },
+      {
+        "basePath": "dist/esm-browser",
+        "files": [
+          "!(*uuid-bin).js"
+        ]
       }
     ]
   },

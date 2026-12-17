@@ -23,6 +23,21 @@
           "nprogress.js",
           "nprogress.css"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "nprogress.umd.js",
+          "nprogress.umd.js.map",
+          "nprogress.mjs",
+          "nprogress.mjs.map"
+        ]
+      },
+      {
+        "basePath": "css",
+        "files": [
+          "nprogress.css"
+        ]
       }
     ]
   },

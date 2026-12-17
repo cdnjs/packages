@@ -29,6 +29,13 @@
         "files": [
           "**/*"
         ]
+      },
+      {
+        "basePath": "umd",
+        "files": [
+          "react-router-redux.js",
+          "react-router-redux.min.js"
+        ]
       }
     ]
   }

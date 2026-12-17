@@ -22,6 +22,15 @@
         "files": [
           "babylon*.!(ts)"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "babylon.js",
+          "babylon.js.map",
+          "babylon.max.js",
+          "babylon.max.js.map"
+        ]
       }
     ]
   },

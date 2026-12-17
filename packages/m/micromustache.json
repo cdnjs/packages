@@ -27,6 +27,13 @@
           "micromustache.umd.js.map",
           "micromustache.umd.min.js.map"
         ]
+      },
+      {
+        "basePath": "dist/browser/amd",
+        "files": [
+          "micromustache.js",
+          "micromustache.js.map"
+        ]
       }
     ]
   },

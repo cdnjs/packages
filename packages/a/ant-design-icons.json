@@ -26,6 +26,12 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "dist/umd",
+        "files": [
+          "icons.min.js"
+        ]
       }
     ]
   },

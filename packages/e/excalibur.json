@@ -28,6 +28,15 @@
           "excalibur.development.js",
           "excalibur.min.development.js"
         ]
+      },
+      {
+        "basePath": "build",
+        "files": [
+          "dist/excalibur.js",
+          "dist/excalibur.min.js",
+          "dist/excalibur.js.map",
+          "dist/excalibur.min.js.map"
+        ]
       }
     ]
   },

@@ -31,6 +31,12 @@
           "*.@(js|mjs|d.ts)",
           "@(angular|react|vue)/*.@(js|mjs|d.ts)"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "*.mjs"
+        ]
       }
     ]
   },

@@ -36,6 +36,13 @@
         "files": [
           "main.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "app.js",
+          "fontawesome-webfont.@(eot|svg|ttf|woff|woff2)"
+        ]
       }
     ]
   },
