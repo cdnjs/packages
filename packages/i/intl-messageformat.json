@@ -28,6 +28,13 @@
         "files": [
           "intl-messageformat.iife.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "intl-messageformat.umd.js",
+          "intl-messageformat.umd.min.js"
+        ]
       }
     ]
   },

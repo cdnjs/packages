@@ -32,6 +32,14 @@
           "js/locale/country-names/*.js",
           "img/*.@(webp|png)"
         ]
+      },
+      {
+        "basePath": "build",
+        "files": [
+          "css/intlTelInput*.css",
+          "js/*.js",
+          "img/*.@(webp|png)"
+        ]
       }
     ]
   },

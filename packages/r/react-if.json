@@ -27,6 +27,12 @@
         "files": [
           "react-if*.js"
         ]
+      },
+      {
+        "basePath": "lib",
+        "files": [
+          "ReactIf.js"
+        ]
       }
     ]
   },

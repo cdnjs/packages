@@ -30,6 +30,34 @@
         "files": [
           "roundProgress*.js"
         ]
+      },
+      {
+        "basePath": "fesm2020",
+        "files": [
+          "angular-svg-round-progressbar.mjs",
+          "angular-svg-round-progressbar.mjs.map"
+        ]
+      },
+      {
+        "basePath": "fesm2015",
+        "files": [
+          "angular-svg-round-progressbar.js",
+          "angular-svg-round-progressbar.js.map"
+        ]
+      },
+      {
+        "basePath": "bundles",
+        "files": [
+          "angular-svg-round-progressbar.umd.js",
+          "angular-svg-round-progressbar.umd.js.map"
+        ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "round-progress.umd.js",
+          "round-progress.umd.js.map"
+        ]
       }
     ]
   },

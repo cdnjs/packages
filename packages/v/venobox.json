@@ -19,6 +19,12 @@
         "files": [
           "*.@(css|js)"
         ]
+      },
+      {
+        "basePath": "venobox",
+        "files": [
+          "*.@(css|js)"
+        ]
       }
     ]
   },

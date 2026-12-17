@@ -29,6 +29,16 @@
           "FlipClock.umd.js.map",
           "themes/flipclock.css"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "flipclock.css",
+          "flipclock.js",
+          "flipclock.js.map",
+          "flipclock.min.js",
+          "flipclock.min.js.map"
+        ]
       }
     ]
   },

@@ -27,6 +27,12 @@
         "files": [
           "mailgun.browser.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "mailgun.web.js"
+        ]
       }
     ]
   },

@@ -26,6 +26,13 @@
         "files": [
           "chess*.js"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "chess.js",
+          "chess.js.map"
+        ]
       }
     ]
   },

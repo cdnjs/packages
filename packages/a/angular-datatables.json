@@ -22,6 +22,15 @@
           "angular-datatables.mjs",
           "angular-datatables.mjs.map"
         ]
+      },
+      {
+        "basePath": "bundles",
+        "files": [
+          "angular-datatables.umd.js",
+          "angular-datatables.umd.js.map",
+          "angular-datatables.umd.min.js",
+          "angular-datatables.umd.min.js.map"
+        ]
       }
     ]
   },

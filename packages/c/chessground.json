@@ -22,6 +22,12 @@
                 "files": [
                     "chessground*.js"
                 ]
+            },
+            {
+                "basePath": "",
+                "files": [
+                    "*.@(js|js.map)"
+                ]
             }
         ]
     },
