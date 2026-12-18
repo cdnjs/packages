@@ -1,0 +1,33 @@
+{
+  "name": "waline-emojis",
+  "description": "Emojis for Waline",
+  "keywords": [
+    "waline",
+    "comment",
+    "blog"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://waline.js.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/walinejs/emojis.git"
+  },
+  "filename": "weibo/info.json",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@waline/emojis",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "*/*.@(json|png|gif|webp)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Mr.Hope"
+    }
+  ]
+}
