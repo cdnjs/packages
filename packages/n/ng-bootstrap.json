@@ -45,6 +45,13 @@
           "*.mjs",
           "*.mjs.map"
         ]
+      },
+      {
+        "basePath": "fesm2020",
+        "files": [
+          "*.mjs",
+          "*.mjs.map"
+        ]
       }
     ]
   },

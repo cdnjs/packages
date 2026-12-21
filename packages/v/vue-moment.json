@@ -30,6 +30,12 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "vue-moment.min.js"
+        ]
       }
     ]
   },

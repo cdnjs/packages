@@ -28,6 +28,13 @@
           "*.js",
           "*.js.map"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "index.js",
+          "index.js.map"
+        ]
       }
     ]
   },

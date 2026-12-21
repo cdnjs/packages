@@ -37,6 +37,19 @@
         "files": [
           "*.js"
         ]
+      },
+      {
+        "basePath": "js",
+        "files": [
+          "sourcebuster.js",
+          "sourcebuster.min.js"
+        ]
+      },
+      {
+        "basePath": "css",
+        "files": [
+          "sourcebuster.css"
+        ]
       }
     ]
   },

@@ -23,6 +23,13 @@
         "files": [
           "*.@(js|map)"
         ]
+      },
+      {
+        "basePath": "output",
+        "files": [
+          "index.js",
+          "index.js.map"
+        ]
       }
     ]
   },

@@ -32,6 +32,13 @@
           "string-fn.umd.js",
           "string-fn.mjs"
         ]
+      },
+      {
+        "basePath": "dist",
+        "files": [
+          "stringFn.esm.js",
+          "stringFn.umd.js"
+        ]
       }
     ]
   },

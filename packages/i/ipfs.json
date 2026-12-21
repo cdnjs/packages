@@ -21,6 +21,12 @@
         "files": [
           "**/!(index.min.js.LICENSE)"
         ]
+      },
+      {
+        "basePath": "",
+        "files": [
+          "index.min.js"
+        ]
       }
     ]
   },
