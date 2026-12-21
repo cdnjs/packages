@@ -1,0 +1,39 @@
+{
+  "name": "posthog-js",
+  "description": "Posthog-js allows you to automatically capture usage and send events to PostHog.",
+  "keywords": [
+    "posthog",
+    "analytics",
+    "product analytics",
+    "session replay",
+    "feature flags",
+    "web analytics"
+  ],
+  "license": "(Apache-2.0 AND MIT)",
+  "homepage": "https://posthog.com/docs/libraries/js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PostHog/posthog-js"
+  },
+  "filename": "array.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "posthog-js",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "!(main).js?(.map)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "PostHog"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
