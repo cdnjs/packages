@@ -23,34 +23,7 @@
       {
         "basePath": "dist",
         "files": [
-          "all-external-dependencies.js?(.map)",
-          "array.js?(.map)",
-          "array.full.js?(.map)",
-          "array.full.es5.js?(.map)",
-          "array.full.no-external.js?(.map)",
-          "array.no-external.js?(.map)",
-          "conversations.js?(.map)",
-          "crisp-chat-integration.js?(.map)",
-          "customizations.full.js?(.map)",
-          "dead-clicks-autocapture.js?(.map)",
-          "default-extensions.js?(.map)",
-          "exception-autocapture.js?(.map)",
-          "external-scripts-loader.js?(.map)",
-          "intercom-integration.js?(.map)",
-          "lazy-recorder.js?(.map)",
-          "loader.js?(.map)",
-          "loader-bootstrap.js?(.map)",
-          "logs.js?(.map)",
-          "posthog-recorder.js?(.map)",
-          "product-tours.js?(.map)",
-          "recorder.js?(.map)",
-          "recorder-v2.js?(.map)",
-          "surveys.js?(.map)",
-          "tracing-headers.js?(.map)",
-          "web-vitals.js?(.map)",
-          "web-vitals-soft-navs.js?(.map)",
-          "web-vitals-with-attribution.js?(.map)",
-          "web-vitals-with-attribution-soft-navs.js?(.map)"
+          "!(main).js?(.map)"
         ]
       }
     ]
