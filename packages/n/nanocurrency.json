@@ -1,0 +1,40 @@
+{
+  "name": "nanocurrency",
+  "description": "A toolkit for the Nano cryptocurrency, allowing you to derive keys, generate seeds, hashes, signatures, proofs of work and blocks.",
+  "keywords": [
+    "crypto",
+    "currency",
+    "nano",
+    "pow",
+    "raiblocks"
+  ],
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/marvinroger/nanocurrency-js/tree/master/packages/nanocurrency",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marvinroger/nanocurrency-js.git"
+  },
+  "filename": "nanocurrency.umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "nanocurrency",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "nanocurrency.umd.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Marvin ROGER",
+      "email": "dev@marvinroger.fr",
+      "url": "https://www.marvinroger.fr"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
