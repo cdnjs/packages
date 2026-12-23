@@ -27,13 +27,6 @@
         "files": [
           "js/*.@(js|wasm)"
         ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "subtitles-octopus*.@(js|wasm|data)",
-          "subtitles-octopus*.js.mem"
-        ]
       }
     ]
   },

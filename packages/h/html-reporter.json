@@ -22,13 +22,6 @@
           "*.min.js",
           "*.min.css"
         ]
-      },
-      {
-        "basePath": "lib/static",
-        "files": [
-          "*.min.js",
-          "*.min.css"
-        ]
       }
     ]
   },

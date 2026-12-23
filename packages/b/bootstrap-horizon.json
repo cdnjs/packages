@@ -23,12 +23,6 @@
         "files": [
           "bootstrap-horizon*"
         ]
-      },
-      {
-        "basePath": "src",
-        "files": [
-          "bootstrap-horizon.css"
-        ]
       }
     ]
   },

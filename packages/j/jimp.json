@@ -31,13 +31,6 @@
           "*.mjs",
           "*.mjs.map"
         ]
-      },
-      {
-        "basePath": "",
-        "files": [
-          "browser.js",
-          "browser.js.map"
-        ]
       }
     ]
   },

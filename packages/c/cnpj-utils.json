@@ -37,12 +37,6 @@
         "files": [
           "*.js"
         ]
-      },
-      {
-        "basePath": "build",
-        "files": [
-          "index.esm.js"
-        ]
       }
     ]
   }

@@ -20,12 +20,6 @@
         "files": [
           "tween.*"
         ]
-      },
-      {
-        "basePath": "src",
-        "files": [
-          "Tween.js"
-        ]
       }
     ],
     "ignoreVersions": [

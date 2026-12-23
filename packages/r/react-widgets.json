@@ -43,20 +43,6 @@
           "styles.css",
           "styles.css.map"
         ]
-      },
-      {
-        "basePath": "lib/umd",
-        "files": [
-          "react-widgets.js",
-          "react-widgets.js.map"
-        ]
-      },
-      {
-        "basePath": "lib",
-        "files": [
-          "styles.css",
-          "styles.css.map"
-        ]
       }
     ]
   },

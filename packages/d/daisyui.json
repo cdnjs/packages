@@ -32,21 +32,6 @@
           "daisyui.css",
           "themes.css"
         ]
-      },
-      {
-        "basePath": "",
-        "files": [
-          "full.css"
-        ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "full.css",
-          "styled.css",
-          "unstyled.css",
-          "themes.css"
-        ]
       }
     ]
   }
