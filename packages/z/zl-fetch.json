@@ -29,12 +29,6 @@
         "files": [
           "*.js"
         ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "index.mjs"
-        ]
       }
     ]
   },

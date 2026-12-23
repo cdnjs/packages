@@ -30,12 +30,6 @@
           "index.js",
           "lib/index.js"
         ]
-      },
-      {
-        "basePath": "",
-        "files": [
-          "react-markdown.min.js"
-        ]
       }
     ]
   },

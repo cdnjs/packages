@@ -30,13 +30,6 @@
         "files": [
           "{,*/}*.js"
         ]
-      },
-      {
-        "basePath": "",
-        "files": [
-          "jquery.cycle2.*.js",
-          "jquery.tcycle.js"
-        ]
       }
     ]
   },

@@ -26,13 +26,6 @@
           "gl-matrix.js",
           "gl-matrix-min.js"
         ]
-      },
-      {
-        "basePath": "dist/esm",
-        "files": [
-          "*.js",
-          "*.js.map"
-        ]
       }
     ]
   },

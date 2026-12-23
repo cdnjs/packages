@@ -29,13 +29,6 @@
           "css/argon*.css",
           "js/argon*.js"
         ]
-      },
-      {
-        "basePath": "core/static/assets",
-        "files": [
-          "css/argon-dashboard*.css",
-          "js/argon-dashboard*.js"
-        ]
       }
     ]
   },

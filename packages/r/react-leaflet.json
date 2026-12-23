@@ -22,18 +22,6 @@
         "files": [
           "*.js"
         ]
-      },
-      {
-        "basePath": "esm",
-        "files": [
-          "*.js"
-        ]
-      },
-      {
-        "basePath": "umd",
-        "files": [
-          "react-leaflet*.js"
-        ]
       }
     ]
   },

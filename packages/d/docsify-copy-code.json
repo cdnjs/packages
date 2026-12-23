@@ -32,13 +32,6 @@
         "files": [
           "docsify-copy-code?(.min).js?(.map)"
         ]
-      },
-      {
-        "basePath": "",
-        "files": [
-          "index.js",
-          "styles.css"
-        ]
       }
     ]
   }

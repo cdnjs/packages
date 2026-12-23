@@ -30,14 +30,6 @@
         "files": [
           "theme-default/*.css"
         ]
-      },
-      {
-        "basePath": "lib",
-        "files": [
-          "index.full.js",
-          "theme-default/*.css",
-          "theme-default/fonts/iconfont.@(css|ttf|woff|woff2)"
-        ]
       }
     ]
   },

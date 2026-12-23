@@ -22,20 +22,6 @@
         "files": [
           "umd/*.js"
         ]
-      },
-      {
-        "basePath": "dist/static/js",
-        "files": [
-          "index.js"
-        ]
-      },
-      {
-        "basePath": "prototype/js",
-        "files": [
-          "videomail-client.js",
-          "videomail-client.min.js",
-          "videomail-client.min.js.map"
-        ]
       }
     ]
   },

@@ -34,12 +34,6 @@
         "files": [
           "*.min.js"
         ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "html5-qrcode.min.js"
-        ]
       }
     ]
   },

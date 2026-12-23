@@ -22,13 +22,6 @@
         "files": [
           "*.css?(.map)"
         ]
-      },
-      {
-        "basePath": "dist",
-        "files": [
-          "font-awesome-animation.css",
-          "font-awesome-animation.min.css"
-        ]
       }
     ]
   },
