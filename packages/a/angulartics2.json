@@ -39,6 +39,10 @@
           "**/*.@(js|ts|map|json)"
         ]
       }
+    ],
+    "ignoreVersions": [
+      "14.1.1",
+      "14.1.2"
     ]
   },
   "authors": [
