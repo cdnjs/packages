@@ -22,7 +22,7 @@
     "amplitude",
     "baidu"
   ],
-  "filename": "bundles/angulartics2.umd.min.js",
+  "filename": "fesm2020/angulartics2.mjs",
   "license": "MIT",
   "name": "angulartics2",
   "repository": {
@@ -36,9 +36,19 @@
       {
         "basePath": "",
         "files": [
-          "**/*.@(js|ts|map|json)"
+          "*.@(d.ts|json)",
+          "*/*.@(d.ts|json)",
+          "providers/*/*.d.ts",
+          "@(bundles|esm5|esm2015|fesm5|fesm2015)/*.js?(.map)",
+          "*/@(bundles|esm5|esm2015|fesm5|fesm2015)/*.js?(.map)",
+          "esm2015/providers/*/*.js",
+          "@(fesm2015|fesm2020)/angulartics2.mjs?(.map)"
         ]
       }
+    ],
+    "ignoreVersions": [
+      "14.1.1",
+      "14.1.2"
     ]
   },
   "authors": [
