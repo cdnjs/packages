@@ -1,0 +1,36 @@
+{
+  "name": "divviup-dap",
+  "description": "TypeScript client for submitting reports to Divvi Up and other Distributed Aggregation Protocol (DAP) servers.",
+  "keywords": [
+    "divviup",
+    "dap",
+    "privacy",
+    "analytics",
+    "prio",
+    "isrg"
+  ],
+  "license": "MPL-2.0",
+  "homepage": "https://divviup.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/divviup/divviup-ts"
+  },
+  "filename": "browser.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@divviup/dap",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "browser.js?(.map)"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Divvi Up (ISRG)"
+    }
+  ]
+}
