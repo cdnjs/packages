@@ -1,0 +1,30 @@
+{
+  "name": "mitt",
+  "description": "Tiny 200b functional Event Emitter / pubsub.",
+  "keywords": [
+    "events",
+    "eventemitter",
+    "emitter",
+    "pubsub"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/developit/mitt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/developit/mitt.git"
+  },
+  "filename": "mitt.umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "mitt",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "mitt.umd.js",
+          "mitt.umd.js.map"
+        ]
+      }
+    ]
+  }
+}
