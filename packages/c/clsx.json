@@ -1,0 +1,38 @@
+{
+  "name": "clsx",
+  "description": "A tiny (239B) utility for constructing className strings conditionally.",
+  "keywords": [
+    "classes",
+    "classname",
+    "classnames"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/lukeed/clsx#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukeed/clsx.git"
+  },
+  "filename": "clsx.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "clsx",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "clsx.min.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Luke Edwards",
+      "email": "luke.edwards05@gmail.com",
+      "url": "https://lukeed.com"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
