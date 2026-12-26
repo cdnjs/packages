@@ -1,0 +1,43 @@
+{
+  "name": "hotkeys-js",
+  "description": "A simple micro-library for defining and dispatching keyboard shortcuts. It has no dependencies.",
+  "keywords": [
+    "hotkey",
+    "hotkeys",
+    "hotkeys-js",
+    "hotkeysjs",
+    "key",
+    "keys",
+    "keyboard",
+    "shortcuts"
+  ],
+  "license": "MIT",
+  "homepage": "https://jaywcjlove.github.io/hotkeys-js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jaywcjlove/hotkeys-js.git"
+  },
+  "filename": "hotkeys-js.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "hotkeys-js",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "hotkeys-js.min.js",
+          "hotkeys-js.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "kenny wong",
+      "email": "wowohoo@qq.com"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
