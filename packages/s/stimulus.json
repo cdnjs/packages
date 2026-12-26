@@ -1,0 +1,31 @@
+{
+  "name": "stimulus",
+  "description": "A modest JavaScript framework for the HTML you already have.",
+  "keywords": [
+    "stimulus"
+  ],
+  "license": "MIT",
+  "homepage": "https://stimulus.hotwired.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hotwired/stimulus.git"
+  },
+  "filename": "stimulus.umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "@hotwired/stimulus",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "stimulus.umd.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Basecamp, LLC"
+    }
+  ]
+}
