@@ -1,0 +1,40 @@
+{
+  "name": "resize-observer-polyfill",
+  "description": "A polyfill for the Resize Observer API",
+  "keywords": [
+    "ResizeObserver",
+    "resize",
+    "observer",
+    "util",
+    "client",
+    "browser",
+    "polyfill",
+    "ponyfill"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/que-etc/resize-observer-polyfill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/que-etc/resize-observer-polyfill.git"
+  },
+  "filename": "ResizeObserver.global.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "resize-observer-polyfill",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "ResizeObserver.global.js",
+          "ResizeObserver.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Denis Rul",
+      "email": "que.etc@gmail.com"
+    }
+  ]
+}
