@@ -1,0 +1,37 @@
+{
+  "name": "jquery-taggingjs",
+  "filename": "tagging.min.js",
+  "description": "A jQuery tag input with keyboard controls, validation and form fields.",
+  "keywords": [
+    "jquery",
+    "tags",
+    "input",
+    "form"
+  ],
+  "homepage": "https://sniperwolf.github.io/taggingJS/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sniperwolf/taggingJS.git"
+  },
+  "autoupdate": {
+    "source": "npm",
+    "target": "jquery-taggingjs",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "tagging.js",
+          "tagging.*.js",
+          "example/tag-*.css"
+        ]
+      }
+    ]
+  },
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Fabrizio Fallico",
+      "url": "https://github.com/sniperwolf"
+    }
+  ]
+}
