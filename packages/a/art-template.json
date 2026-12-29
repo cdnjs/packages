@@ -11,26 +11,6 @@
     "url": "git://github.com/aui/art-template.git"
   },
   "filename": "index.js",
-  "autoupdate": {
-    "source": "npm",
-    "target": "art-template",
-    "fileMap": [
-      {
-        "basePath": "",
-        "files": [
-          "**/*.@(js|ts)"
-        ]
-      }
-    ],
-    "ignoreVersions": [
-      "4.13.[3-9]*",
-      "4.13.??*",
-      "4.1[4-9]*",
-      "4.[2-9]?.*",
-      "[5-9]*",
-      "[1-9]?.*"
-    ]
-  },
   "authors": [
     {
       "name": "tangbin",
