@@ -13,18 +13,6 @@
     "type": "git",
     "url": "https://github.com/facebook/relay.git"
   },
-  "autoupdate": {
-    "source": "npm",
-    "target": "react-relay",
-    "fileMap": [
-      {
-        "basePath": "dist",
-        "files": [
-          "**/*"
-        ]
-      }
-    ]
-  },
   "authors": [
     {
       "name": "Facebook Inc"
