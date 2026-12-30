@@ -39,7 +39,10 @@
         "basePath": "",
         "files": [
           "browser.min.js",
-          "main.js"
+          "main.js",
+          "main.d.ts",
+          "es2026/browser.min.js",
+          "es2026/main.js"
         ]
       }
     ]
